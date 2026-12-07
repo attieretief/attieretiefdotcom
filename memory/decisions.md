@@ -267,3 +267,9 @@ exactly what it was told; what it was told was wrong.
   history grid correct and no history block under Choral works; at 390×2100 the date stacks
   above its event and nothing overflows; the landing page at 1280×1250 shows the reworded
   Projects card wrapping to two lines like Genealogy beside it.
+- **Papers no longer under review are listed as "Working paper", without their submission
+  history (2026-12-07).** The page still showed four papers as under review after every one had
+  been declined, which was false in public. Declined submissions are not listed; the record is the
+  work, not its rejections. Once a working paper is deposited on Zenodo, its card gains a history
+  line ("Deposited on Zenodo", dated) and a DOI link, so the deposit reaches the feed. P1 keeps its
+  full history because it is still under review.
