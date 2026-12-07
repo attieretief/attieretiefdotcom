@@ -35,3 +35,6 @@ No hard blockers or known bugs captured. A few optional/deferred items noted alo
 
 _Migrated conversations here ended at natural stopping points rather than leaving explicit
 unfinished tasks, so treat this list as light._
+- **Indexing follow-ups (2026-12-07).** After the about/indexing PR merges: Attie verifies the domain in
+  Google Search Console and Bing Webmaster Tools and submits the sitemap. Genealogy pages need
+  canonical/OG in their Astro source; `music/index.html` noindex needs a keep/drop decision.

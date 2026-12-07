@@ -267,3 +267,15 @@ exactly what it was told; what it was told was wrong.
   history grid correct and no history block under Choral works; at 390×2100 the date stacks
   above its event and nothing overflows; the landing page at 1280×1250 shows the reworded
   Projects card wrapping to two lines like Genealogy beside it.
+
+## 2026-12-07 — /about/ and one search entity (branch claude/about-and-indexing, draft PR)
+
+- **Attie publicly links his business and writing identities** (audit 2026-12-06: site unindexed,
+  name swamped by other Retiefs). `/about/` ties founder/director of Linc Communications (Pty) Ltd,
+  independent theologian and writer, and composer; it carries the Publications list.
+- **Structured data uses stable `@id`s** — `#person`, `#linc`, and the DOI URL for the Sophia
+  article — on home, about and research, so engines merge them into one entity.
+- **jobTitle "Founder and Director"** is linc.co.za/about-us verbatim; prose says "co-founded"
+  because that page lists two founders.
+- **The Sophia title is "…Case against Actual Infinities"** (lower-case *against*), per Crossref.
+- **About is a footer link, not an eleventh card** — the ten-card grid decision stands.

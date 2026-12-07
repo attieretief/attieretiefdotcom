@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — Attie Retief: founder of Linc, theologian, composer</title>
+    <meta name="description" content="Attie Retief of Cape Town: founder and director of Linc Communications, a Microsoft Dynamics 365 Business Central partner; independent theologian published in Sophia; composer of the Paraverses hymnal.">
+    <link rel="canonical" href="https://attieretief.com/about/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="About Attie Retief">
+    <meta property="og:description" content="Founder and director of Linc. Independent theologian and writer. Composer.">
+    <meta property="og:url" content="https://attieretief.com/about/">
+    <meta property="og:image" content="https://attieretief.com/avatar.png">
+    <meta property="og:site_name" content="Attie Retief">
+    <meta property="profile:first_name" content="Attie">
+    <meta property="profile:last_name" content="Retief">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="About Attie Retief">
+    <meta name="twitter:description" content="Founder and director of Linc. Independent theologian and writer. Composer.">
+    <meta name="twitter:image" content="https://attieretief.com/avatar.png">
+
+    <!-- Structured Data. The Person, Organization and ScholarlyArticle carry the
+         same @id on every page that describes them (index.html, research/), so
+         search engines merge them into one entity rather than three Attie Retiefs. -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ProfilePage",
+                "@id": "https://attieretief.com/about/",
+                "url": "https://attieretief.com/about/",
+                "name": "About Attie Retief",
+                "mainEntity": { "@id": "https://attieretief.com/#person" }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://attieretief.com/#person",
+                "name": "Attie Retief",
+                "alternateName": "A. Retief",
+                "url": "https://attieretief.com/",
+                "image": "https://attieretief.com/avatar.png",
+                "jobTitle": "Founder and Director",
+                "worksFor": { "@id": "https://attieretief.com/#linc" },
+                "homeLocation": { "@type": "Place", "name": "Cape Town, South Africa" },
+                "knowsAbout": [
+                    "Microsoft Dynamics 365 Business Central",
+                    "ERP software",
+                    "Reformed theology",
+                    "Philosophy of physics",
+                    "Science and religion",
+                    "Hymnody",
+                    "Choral composition"
+                ],
+                "sameAs": [
+                    "https://orcid.org/0009-0008-2426-9713",
+                    "https://linc.co.za/about-us/",
+                    "https://www.linkedin.com/in/attieretief/",
+                    "https://www.youtube.com/@attieretief",
+                    "https://github.com/attieretief"
+                ]
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://attieretief.com/#linc",
+                "name": "Linc",
+                "legalName": "Linc Communications (Pty) Ltd",
+                "url": "https://linc.co.za/",
+                "sameAs": "https://linc.co.za/about-us/",
+                "location": { "@type": "Place", "name": "Cape Town, South Africa" },
+                "founder": { "@id": "https://attieretief.com/#person" }
+            },
+            {
+                "@type": "ScholarlyArticle",
+                "@id": "https://doi.org/10.1007/s11841-026-01176-z",
+                "headline": "Quantised Spacetime and the Case against Actual Infinities",
+                "name": "Quantised Spacetime and the Case against Actual Infinities",
+                "author": { "@id": "https://attieretief.com/#person" },
+                "datePublished": "2026-09-19",
+                "isPartOf": { "@type": "Periodical", "name": "Sophia", "publisher": { "@type": "Organization", "name": "Springer" } },
+                "url": "https://doi.org/10.1007/s11841-026-01176-z",
+                "sameAs": "https://doi.org/10.1007/s11841-026-01176-z"
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --color-bg: #0a0a0f;
+            --color-surface: #12121a;
+            --color-border: rgba(255, 255, 255, 0.06);
+            --color-text: #e8e8ed;
+            --color-text-muted: #8a8a9a;
+            --color-accent: #6366f1;
+            --color-accent-glow: rgba(99, 102, 241, 0.15);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: var(--color-bg);
+            color: var(--color-text);
+            min-height: 100vh;
+        }
+
+        .topbar {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 1.1rem 1.5rem;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .topbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            text-decoration: none;
+            color: var(--color-text);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .topbar-brand .dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--color-accent);
+            box-shadow: 0 0 12px var(--color-accent-glow);
+        }
+
+        .topbar-section { color: var(--color-text-muted); font-size: 0.95rem; }
+
+        .page {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 4rem;
+        }
+
+        .page-header {
+            display: flex;
+            gap: 1.4rem;
+            align-items: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .page-header img {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            border: 1px solid var(--color-border);
+            flex-shrink: 0;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            margin-bottom: 0.35rem;
+        }
+
+        .roles {
+            color: var(--color-text-muted);
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        .lede {
+            font-family: "Georgia", "Times New Roman", serif;
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 1.08rem;
+            line-height: 1.8;
+            max-width: 62ch;
+        }
+
+        h2 {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--color-text-muted);
+            margin: 2.6rem 0 1rem;
+        }
+
+        .role {
+            padding: 1.4rem 1.6rem;
+            background: rgba(18, 18, 26, 0.7);
+            border: 1px solid var(--color-border);
+            border-radius: 14px;
+            margin-bottom: 1rem;
+        }
+
+        .role h3 {
+            font-size: 1.08rem;
+            font-weight: 650;
+            margin-bottom: 0.55rem;
+        }
+
+        .role p, .pub p {
+            color: rgba(232, 232, 237, 0.78);
+            font-size: 0.94rem;
+            line-height: 1.75;
+        }
+
+        .role p + p { margin-top: 0.6rem; }
+
+        .page a:not(.orcid-chip) {
+            color: var(--color-text);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(99, 102, 241, 0.45);
+        }
+
+        .page a:not(.orcid-chip):hover { color: var(--color-accent); }
+
+        .pub {
+            padding: 1.3rem 1.6rem;
+            border-left: 2px solid rgba(99, 102, 241, 0.45);
+            background: rgba(18, 18, 26, 0.5);
+            border-radius: 0 14px 14px 0;
+            margin-bottom: 1rem;
+        }
+
+        .pub .cite { font-size: 0.98rem; color: var(--color-text); }
+        .pub .meta { margin-top: 0.5rem; font-size: 0.82rem; color: var(--color-text-muted); }
+
+        .orcid-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            margin-top: 0.4rem;
+            padding: 0.35rem 0.8rem;
+            border: 1px solid var(--color-border);
+            border-radius: 999px;
+            background: rgba(10, 10, 15, 0.55);
+            color: var(--color-text-muted);
+            font-size: 0.8rem;
+            text-decoration: none;
+            transition: all 0.25s ease;
+        }
+
+        .orcid-chip:hover { border-color: rgba(99, 102, 241, 0.3); color: var(--color-text); }
+
+        .orcid-chip .orcid-mark {
+            width: 14px; height: 14px; border-radius: 50%;
+            background: #a6ce39;
+            color: #0a0a0f;
+            font-weight: 700;
+            font-size: 9px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .elsewhere {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.4rem;
+            font-size: 0.92rem;
+        }
+
+        footer {
+            margin-top: 3.5rem;
+            color: var(--color-text-muted);
+            font-size: 0.75rem;
+            opacity: 0.5;
+        }
+
+        @media (max-width: 480px) {
+            .page { padding: 2rem 1.1rem 3rem; }
+            .page-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+            h1 { font-size: 1.6rem; }
+            .role, .pub { padding: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <a href="/" class="topbar-brand">
+            <span class="dot"></span>
+            <span>Attie Retief</span>
+        </a>
+        <span class="topbar-section">/ About</span>
+    </header>
+
+    <main class="page">
+        <div class="page-header">
+            <img src="/avatar.png" alt="Attie Retief" width="88" height="88">
+            <div>
+                <h1>Attie Retief</h1>
+                <p class="roles">Founder and director of Linc &middot; independent theologian and writer &middot; composer. Cape Town.</p>
+            </div>
+        </div>
+
+        <p class="lede">Three jobs, one person. By day I build business software; the rest of the time I write about where physics and the Christian faith meet, and set words to music for congregations to sing. The site links them because they are the same habit of mind: take something complicated and make it hold.</p>
+
+        <h2>Business</h2>
+        <section class="role" id="linc">
+            <h3>Linc &mdash; founder and director</h3>
+            <p>I co-founded <a href="https://linc.co.za/about-us/" target="_blank" rel="noopener">Linc Communications (Pty) Ltd</a> in Cape Town and am one of its directors. Linc is a Microsoft Dynamics 365 Business Central partner and an independent software vendor: we implement Business Central and build our own products on it &mdash; ProduceLinc, WineLinc, FarmLinc, DataLinc and CommLinc.</p>
+        </section>
+
+        <h2>Theology and writing</h2>
+        <section class="role" id="theology">
+            <h3>Independent theologian and writer</h3>
+            <p>No chair, no institution. I work on Reformed theology in conversation with contemporary physics, under an explicit method for not claiming more than the science allows. One paper is published in <em>Sophia</em>; five more are under review &mdash; see <a href="/research/">Research</a>.</p>
+            <p>The book-length version is <a href="/cosmic-wonder/"><em>Reasonable Wonder: How the Newest Physics Echoes the Oldest Story</em></a>, written and seeking a publisher. In Afrikaans, <a href="https://aletheia.attieretief.com" target="_blank" rel="noopener">Aletheia</a> is a Reformed course series weaving together faith, philosophy and science. And there are <a href="/writing/">seventy poems</a>, in Afrikaans and English.</p>
+        </section>
+
+        <h2>Music</h2>
+        <section class="role" id="music">
+            <h3>Composer</h3>
+            <p><a href="https://paraverses.attieretief.com" target="_blank" rel="noopener"><em>Paraverses</em></a> is a hymnal in progress: newly composed worship songs, original words and original music, in the line of the GKSA <em>Skrifberymings</em> and the Scottish <em>Paraphrases</em>, with simple melodies a congregation can sing without a band.</p>
+            <p>Beyond it, choral work &mdash; a <em>Requiem</em> begun in 1992 and still going, and smaller pieces for choir (see <a href="/projects/#choral-works">Projects</a>) &mdash; and piano on <a href="https://www.youtube.com/@attieretief" target="_blank" rel="noopener">YouTube</a>.</p>
+        </section>
+
+        <h2 id="publications">Publications</h2>
+        <div class="pub">
+            <p class="cite">Retief, A. (2026). Quantised Spacetime and the Case against Actual Infinities. <em>Sophia</em>. <a href="https://doi.org/10.1007/s11841-026-01176-z" target="_blank" rel="noopener">https://doi.org/10.1007/s11841-026-01176-z</a></p>
+            <p class="meta">Peer-reviewed article &middot; Springer &middot; published online 19 September 2026</p>
+        </div>
+        <a class="orcid-chip" href="https://orcid.org/0009-0008-2426-9713" target="_blank" rel="noopener">
+            <span class="orcid-mark">iD</span>
+            ORCID 0009-0008-2426-9713
+        </a>
+
+        <h2>Elsewhere</h2>
+        <ul class="elsewhere">
+            <li><a href="https://linc.co.za/about-us/" target="_blank" rel="noopener">Linc</a></li>
+            <li><a href="https://www.linkedin.com/in/attieretief/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://orcid.org/0009-0008-2426-9713" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a href="https://www.youtube.com/@attieretief" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://github.com/attieretief" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+
+        <footer>&copy; 2026 Attie Retief</footer>
+    </main>
+
+    <script data-goatcounter="https://attieretief.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

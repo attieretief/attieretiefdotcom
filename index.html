@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Attie Retief</title>
+    <title>Attie Retief — founder of Linc, theologian, composer</title>
     <meta name="description" content="Attie Retief — co-founder of Linc, pianist, composer, and author of Reasonable Wonder, with research published in Sophia. Explore projects, music, research and writing.">
     <link rel="canonical" href="https://attieretief.com/">
 
@@ -25,27 +25,50 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Attie Retief",
-        "url": "https://attieretief.com",
-        "image": "https://attieretief.com/avatar.png",
-        "subjectOf": {
-            "@type": "ScholarlyArticle",
-            "name": "Quantised Spacetime and the Case Against Actual Infinities",
-            "isPartOf": { "@type": "Periodical", "name": "Sophia" },
-            "datePublished": "2026-09-19",
-            "sameAs": "https://doi.org/10.1007/s11841-026-01176-z"
-        },
-        "sameAs": [
-            "https://orcid.org/0009-0008-2426-9713",
-            "https://www.linkedin.com/in/attieretief/",
-            "https://www.youtube.com/@attieretief"
-        ],
-        "worksFor": {
-            "@type": "Organization",
-            "name": "Linc",
-            "url": "https://linc.co.za"
-        }
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://attieretief.com/#website",
+                "url": "https://attieretief.com/",
+                "name": "Attie Retief",
+                "publisher": { "@id": "https://attieretief.com/#person" }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://attieretief.com/#person",
+                "name": "Attie Retief",
+                "alternateName": "A. Retief",
+                "url": "https://attieretief.com/",
+                "image": "https://attieretief.com/avatar.png",
+                "description": "Founder and director of Linc, independent theologian and writer, composer. Cape Town.",
+                "jobTitle": "Founder and Director",
+                "worksFor": {
+                    "@type": "Organization",
+                    "@id": "https://attieretief.com/#linc",
+                    "name": "Linc",
+                    "legalName": "Linc Communications (Pty) Ltd",
+                    "url": "https://linc.co.za/"
+                },
+                "sameAs": [
+                    "https://orcid.org/0009-0008-2426-9713",
+                    "https://linc.co.za/about-us/",
+                    "https://www.linkedin.com/in/attieretief/",
+                    "https://www.youtube.com/@attieretief",
+                    "https://github.com/attieretief"
+                ]
+            },
+            {
+                "@type": "ScholarlyArticle",
+                "@id": "https://doi.org/10.1007/s11841-026-01176-z",
+                "headline": "Quantised Spacetime and the Case against Actual Infinities",
+                "name": "Quantised Spacetime and the Case against Actual Infinities",
+                "author": { "@id": "https://attieretief.com/#person" },
+                "datePublished": "2026-09-19",
+                "isPartOf": { "@type": "Periodical", "name": "Sophia" },
+                "url": "https://doi.org/10.1007/s11841-026-01176-z",
+                "sameAs": "https://doi.org/10.1007/s11841-026-01176-z"
+            }
+        ]
     }
     </script>
 
@@ -557,7 +580,7 @@
             </a>
         </div>
 
-        <footer>&copy; 2026 Attie Retief &middot; <a href="/updates/">All updates</a> &middot; <a href="https://github.com/attieretief" target="_blank" rel="noopener">GitHub</a></footer>
+        <footer>&copy; 2026 Attie Retief &middot; <a href="/about/">About</a> &middot; <a href="/updates/">All updates</a> &middot; <a href="https://github.com/attieretief" target="_blank" rel="noopener">GitHub</a></footer>
     </div>
 
     <script>
