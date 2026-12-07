@@ -122,3 +122,7 @@ from the git log and migrated conversations; treat undated items as approximate.
 
 - 2026-10-17: Added unlisted LC 500 provenance page at /p/d78a95d992aa/ (noindex, not in sitemap/feed/home). Showcase only — transaction documents and correspondence deliberately kept off the site; originals live in Attie's mail archive.
 - 2026-11-24: LC 500 page — Cars.co.za launch review (Gero Lilleike, 14 Jun 2017) expanded in the Franschhoek chapter with its road-and-track video embedded (YouTube EZ1tboTJYMo); logbook gains a June 2017 launch entry; sources list both.
+- 2026-12-07: Branch `claude/about-and-indexing` (draft PR): new `/about/` page, unified JSON-LD
+  (`#person`/`#linc`/DOI ids), DOI on research, home title disambiguated, Twitter/OG gaps filled on
+  research/writing/join, sitemap rebuilt with /about/ and all 70 poems. Verified by local serve +
+  Playwright at 1280 and 390 — no overflow, no page errors, all JSON-LD parses.
